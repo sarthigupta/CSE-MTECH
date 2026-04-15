@@ -47,3 +47,13 @@
     background: #085290; /* kiet-bg-primary fallback */
   }
 }
+
+/* Global Reusable Card Animations */
+.hover-zoom-card {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.hover-zoom-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.08) !important;
+}

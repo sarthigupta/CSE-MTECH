@@ -69,12 +69,12 @@ export default function Highlights() {
   ];
 
   return (
-    <section id="highlights" className="py-5 bg-light">
-      <div className="container py-5">
+    <section id="highlights" className="py-4 bg-light">
+      <div className="container py-3">
         
         {/* --- Program Highlights Section --- */}
         <div className="mb-5 pb-4">
-          <div className="text-center mb-5">
+          <div className="text-center mb-3">
             <h2 className="display-6 fw-bold text-dark mb-2">
               Program Highlights
             </h2>
@@ -91,7 +91,7 @@ export default function Highlights() {
               return (
                 <div className="col-md-6 col-lg-4" key={index}>
                   <div 
-                    className="card h-100 border-0 shadow-sm transition-all rounded-4 overflow-hidden"
+                    className="card hover-zoom-card h-100 border-0 shadow-sm transition-all rounded-4 overflow-hidden"
                     style={{ transform: isHovered ? 'translateY(-5px)' : 'none' }}
                     onMouseEnter={() => setHoveredProg(index)}
                     onMouseLeave={() => setHoveredProg(null)}
@@ -132,7 +132,7 @@ export default function Highlights() {
 
         {/* --- Department's Highlights Section --- */}
         <div className="mt-5 pt-5">
-          <div className="text-center mb-5">
+          <div className="text-center mb-3">
             <h2 className="display-6 fw-bold text-dark mb-2">
               Department&apos;s Highlights
             </h2>
@@ -148,7 +148,7 @@ export default function Highlights() {
               return (
                 <div className="col-lg-6" key={highlight.id}>
                   <div
-                    className="card h-100 border-0 shadow-sm p-4 rounded-4 transition-all"
+                    className="card hover-zoom-card h-100 border-0 shadow-sm p-4 rounded-4 transition-all"
                     style={{ transform: isHovered ? 'translateY(-5px)' : 'none' }}
                     onMouseEnter={() => setHoveredDept(index)}
                     onMouseLeave={() => setHoveredDept(null)}
@@ -186,7 +186,7 @@ export default function Highlights() {
 
         {/* --- Why Choose Our Program Section --- */}
         <div className="mt-5 pt-5 text-center">
-          <h3 className="display-6 fw-bold text-dark mb-5">
+          <h3 className="display-6 fw-bold text-dark mb-3">
             Why Choose Our Program?
           </h3>
           
@@ -197,7 +197,7 @@ export default function Highlights() {
               return (
                 <div className="col-md-4" key={index}>
                   <div
-                    className="card h-100 border-0 p-5 rounded-4 transition-all"
+                    className="card hover-zoom-card h-100 border-0 p-5 rounded-4 transition-all"
                     style={{
                       backgroundColor: '#ffffff',
                       boxShadow: isHovered ? '0 1rem 3rem rgba(0,0,0,.15)' : '0 .125rem .25rem rgba(0,0,0,.05)',
